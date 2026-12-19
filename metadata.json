@@ -1,0 +1,6 @@
+{
+  "name": "Marcos — Base de Plataforma 2D",
+  "description": "Protótipo inicial de movimentação de plataforma 2D do personagem Marcos com física suave, animações de estado e controles multi-touch para celular.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
